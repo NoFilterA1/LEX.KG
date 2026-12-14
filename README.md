@@ -1,6 +1,6 @@
 # 🤖 LEX.KG — Smart Legal Assistant
 
-![LEX.KG Banner](https://i.imgur.com/kGoC6LW.png)
+![LEX.KG](./assets/banner.svg)
 
 **LEX.KG** is an AI-powered legal assistant that helps users **understand the law, act confidently, and reach results** — from legal explanation to filing documents.
 
